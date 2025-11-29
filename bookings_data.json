@@ -1,0 +1,93 @@
+{
+  "events": {
+    "f7f48a": {
+      "event_id": "f7f48a",
+      "name": "Концерт",
+      "date": "2025-12-20",
+      "seats": {
+        "1": "booked",
+        "2": "free",
+        "3": "free",
+        "4": "free",
+        "5": "free",
+        "6": "free",
+        "7": "free",
+        "8": "free",
+        "9": "free",
+        "10": "free",
+        "11": "free",
+        "12": "free",
+        "13": "free",
+        "14": "free",
+        "15": "free",
+        "16": "free",
+        "17": "free",
+        "18": "free",
+        "19": "free",
+        "20": "free",
+        "21": "free",
+        "22": "free",
+        "23": "free",
+        "24": "free",
+        "25": "free",
+        "26": "free",
+        "27": "free",
+        "28": "free",
+        "29": "free",
+        "30": "free"
+      }
+    },
+    "6bbf0b": {
+      "event_id": "6bbf0b",
+      "name": "Рок-фестиваль",
+      "date": "2025-12-25",
+      "seats": {
+        "1": "free",
+        "2": "free",
+        "3": "free",
+        "4": "free",
+        "5": "free",
+        "6": "free",
+        "7": "free",
+        "8": "free",
+        "9": "free",
+        "10": "free",
+        "11": "free",
+        "12": "free",
+        "13": "free",
+        "14": "free",
+        "15": "free",
+        "16": "free",
+        "17": "free",
+        "18": "free",
+        "19": "free",
+        "20": "free"
+      }
+    },
+    "3c577a": {
+      "event_id": "3c577a",
+      "name": "Театр",
+      "date": "2025-12-30",
+      "seats": {
+        "1": "free",
+        "2": "free",
+        "3": "free",
+        "4": "free",
+        "5": "free",
+        "6": "free",
+        "7": "free",
+        "8": "free",
+        "9": "free",
+        "10": "free"
+      }
+    }
+  },
+  "bookings": {
+    "967a1371": {
+      "booking_id": "967a1371",
+      "event_id": "f7f48a",
+      "seat_number": 1,
+      "username": "An"
+    }
+  }
+}
