@@ -88,7 +88,7 @@ class Booking:
             "booking_id": self.booking_id,
             "event_id": self.event_id,
             "seat_number": self.seat_number,
-            "username": self.username,
+            "username": self.username
         }
 
     @classmethod
